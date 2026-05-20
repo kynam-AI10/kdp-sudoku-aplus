@@ -1,0 +1,7 @@
+google-genai>=2.4.0
+Pillow>=10.0.0
+reportlab>=4.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+pdf2image>=1.16.0
+numpy>=1.24.0
